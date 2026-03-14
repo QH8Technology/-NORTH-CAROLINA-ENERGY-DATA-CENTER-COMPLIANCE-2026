@@ -387,6 +387,29 @@ QH8 provides infrastructure telemetry and operational documentation tools that m
 **QH8 Technologies**  
 Email: **contact@qh8technologies.com**
 
+---
+
+## 📖 Related Infrastructure Documentation
+
+This repository focuses on **energy infrastructure performance and data center readiness in North Carolina**.
+
+Additional technical references:
+
+• **QH8 Infrastructure Optimization Framework**  
+https://github.com/QH8Technology/qh8-infrastructure-optimization  
+Core telemetry architecture for electrical monitoring, thermal performance tracking, and infrastructure analysis.
+
+• **Texas Infrastructure Governance & Grid Operations**  
+https://github.com/QH8Technology/texas-infrastructure-energy-cybersecurity-qa-2026  
+Advanced infrastructure monitoring in ERCOT grid environments and large-load data centers.
+
+• **Georgia Infrastructure & Cybersecurity Monitoring**  
+https://github.com/QH8Technology/Georgia-State-Infrastructure-Energy-Cybersecurity-2026-Q-A  
+Infrastructure telemetry applications across EV networks, healthcare facilities, and critical operations.
+
+• **QH8 Technologies Platform**  
+https://qh8technologies.com  
+Infrastructure telemetry tools and operational monitoring solutions.
 For infrastructure telemetry, power-quality monitoring, operational evidence systems, and critical-facility documentation inquiries, contact QH8 Technologies directly.
 
 🛡️ QH8 Technologies
